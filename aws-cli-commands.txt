@@ -1,0 +1,15 @@
+# AWS CLI Commands
+
+## EC2
+
+# Check instance state
+aws ec2 describe-instances --instance-ids <instance-id> --query "Reservations[0].Instances[0].State.Name" --output text
+
+# Stop an instance
+aws ec2 stop-instances --instance-ids <instance-id>
+
+# Start an instance
+aws ec2 start-instances --instance-ids <instance-id>
+
+# Reboot an instance
+aws ec2 reboot-instances --instance-ids <instance-id>

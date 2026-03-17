@@ -1,0 +1,21 @@
+# Environment variables — never commit these
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# macOS
+.DS_Store
+
+#aws pem file
+/*.pem
+
+
