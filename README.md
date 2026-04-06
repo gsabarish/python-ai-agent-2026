@@ -10,6 +10,9 @@ A single Amazon Bedrock Agent that restarts an EC2 instance from a natural langu
 ### [Phase 2 — Multi-Agent Workflow: EC2 Incident Response](multi-agent-workflow/README.md)
 A supervisor/sub-agent system using Bedrock Multi-Agent Collaboration to automate EC2 incident response. A supervisor coordinates a diagnostician and a remediator to detect and resolve EC2 issues autonomously.
 
+### [Phase 3 — AgentCore Deployment](agentcore-deployment/README.md)
+Packages the multi-agent system into a Docker container and deploys it to Amazon BedrockAgentCore. Introduces production patterns — structured logging, config management, FastAPI health endpoints, and ECR image delivery.
+
 ## Repository Structure
 
 ```
@@ -26,6 +29,16 @@ python-ai-agent-2026/
 │   └── agents/
 │       ├── diagnose_instance.py
 │       └── remediate_instance.py
+│
+├── agentcore-deployment/        # Phase 3 — AgentCore Deployment
+│   ├── README.md
+│   ├── app.py
+│   ├── deploy.py
+│   ├── invoke_runtime.py
+│   ├── Dockerfile
+│   ├── requirements.txt
+│   └── configs/
+│       └── settings.py
 │
 └── concepts/                    # Intermediate Python concept practice
 ```

@@ -81,6 +81,7 @@ Each subfolder maps to a concept. Files here are for learning, not production.
 
 - **Explain, don't just solve.** When I'm stuck, ask guiding questions before giving the full answer.
 - **Step by Step Walkthrough** When generating code, generate it as if a human is writing code. DO NOT write a full app or a workflow but INSTEAD Walk me through step by step.
+- **No code echo after write** After writing code to a file, do NOT repeat the same code in the chat output. Writing to the file is sufficient. This includes suppressing any code shown in tool result summaries like "Added N lines" — acknowledge the line count only, never the code content.
 - **Connect concepts to the project.** If I ask about decorators, show me how it applies to my agent code, not a textbook example.
 - **Point out Pythonic improvements.** If I write something that works but isn't idiomatic, tell me and explain why the better version is better.
 - **Flag things I should know.** Common Python pitfalls, gotchas specific to boto3/Bedrock, anything that would bite me in production.

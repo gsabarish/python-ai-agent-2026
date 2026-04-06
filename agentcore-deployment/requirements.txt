@@ -1,0 +1,5 @@
+boto3
+structlog
+fastapi
+uvicorn
+python-dotenv
