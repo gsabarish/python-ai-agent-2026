@@ -59,6 +59,41 @@ Testing: SSH into instance → run `stress --cpu $(nproc) --timeout 300` → wai
 Containerizing and deploying the multi-agent system to Amazon BedrockAgentCore. Focus on
 production patterns — logging, config management, health checks, IAM.
 
+### Phase 4 — Claude API: SRE Runbook Assistant (`claude-api/`)
+Using the Anthropic API directly (not boto3) to build an SRE runbook assistant. Covers:
+multi-turn conversations, streaming responses, structured data extraction, and automated
+prompt testing pipelines with objective scoring.
+
+### Phase 5 — MCP Server + Client: AWS Resource Inspector (`mcp-server/`)
+Build an MCP server that exposes EC2, CloudWatch, and RDS tools. Connect it to Claude Desktop
+so you can ask natural language questions about AWS resource health. Covers MCP server protocol,
+tool definitions, and client/server architecture.
+
+### Phase 6 — RAG: Incident Post-Mortem Search (`rag-postmortem/`)
+Build a RAG pipeline that ingests past incident post-mortems into a Bedrock Knowledge Base.
+Query with hybrid search (semantic + BM25) to find similar past incidents. Covers text chunking,
+embeddings, vector search, and retrieval-augmented generation.
+
+### Phase 7 — Agent Skills + Subagents + Hooks: On-Call Escalation (`agent-skills/`)
+Build a Claude Agent SDK agent with custom skills — PagerDuty lookup, Slack notification,
+runbook retrieval — and advanced patterns: pre/post hooks, human-in-the-loop approval,
+persistent memory across sessions, and streaming responses.
+
+### Phase 8 — Capstone: Full SRE Platform (`capstone/`)
+Connect all phases into a single end-to-end SRE platform. MCP server exposes RAG and AWS tools.
+Multi-agent workflow handles diagnosis and remediation. Agent Skills layer handles escalation
+and human approval. Deployed via AgentCore.
+
+### Phase 9 — Advanced Claude Features (`advanced-features/`)
+Covers prompt caching, extended thinking, image processing (screenshot analysis), and
+computer use for automated UI testing of SRE dashboards.
+
+### Phase 10 — Claude Code on Bedrock (`bedrock-claude-code/`)
+Deploy the final SRE platform so the team accesses it via Bedrock-hosted Claude Code.
+Covers team access management, IAM configuration, and usage optimization.
+
+### Phase 11 — Computer Use (`computer-use/`)
+Automated UI testing and interaction for SRE dashboards using Claude's computer use capability.
 
 ### Concepts (`concepts/`)
 Practice files for intermediate Python topics studied alongside the project work.
